@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Author: Isaac Bai. Last modified by: Isaac Bai. -->
 <rss version="2.0"
      xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
      xmlns:atom="http://www.w3.org/2005/Atom"
@@ -25,208 +26,99 @@
     <atom:link href="https://ibai1017.github.io/impodcasts/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>Medical Ethics</title>
-      <description>Medical ethics and the applied/oral exam: the general approach to clinical scenarios (differential, SPEDD and ABC-MOIF, treat the unstable patient first), patient-centred communication with FIFE and the social determinants of health, consent and capacity (the four requirements, the reasonable patient standard, the substitute decision maker hierarchy, and refusal of life-saving treatment), fitness to drive (the duty to report and the key seizure, dementia, sleep apnea, vision, and cardiac thresholds), the troubled colleague, end-of-life care including MAID (eligibility, the two tracks, Audrey's amendment, and conscientious objection) and withdrawal versus withholding (Rasouli and the no-CPR order), disclosure of medical error, confidentiality and mandatory reporting, patient safety, and Truth and Reconciliation with the health-care calls to action.</description>
-      <itunes:summary>Applied-exam approach, consent and capacity, the SDM hierarchy, fitness to drive, MAID and withdrawal versus withholding, error disclosure, confidentiality, and Truth and Reconciliation.</itunes:summary>
-      <enclosure url="https://ibai1017.github.io/impodcasts/Medical_Ethics_2026_Podcast.mp3" length="22032813" type="audio/mpeg"/>
-      <guid isPermaLink="false">note-medical-ethics</guid>
-      <pubDate>Thu, 29 Oct 2026 13:00:00 +0000</pubDate>
-      <itunes:duration>1377</itunes:duration>
-      <itunes:episode>17</itunes:episode>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-
-    <item>
-      <title>Neurological Emergencies</title>
-      <description>The acute neurology emergencies: status epilepticus (the 5-minute definition, ABCs with glucose and thiamine, a benzodiazepine plus a loading agent, refractory management, and treating the cause), epilepsy classification and the seizure mimics, acute neuromuscular respiratory failure with the 20-30-40 intubation rule covering myasthenic crisis (including the MuSK pyridostigmine paradox) and Guillain-Barre syndrome, the dangerous secondary headaches via SNOOP (raised intracranial pressure, aneurysmal subarachnoid hemorrhage, cerebral venous thrombosis), migraine treatment and anti-CGRP prevention, spinal cord syndromes and cervical myelopathy, plus the high-yield bonus material: herpes and autoimmune encephalitis, the HINTS exam and Wallenberg syndrome, and checkpoint-inhibitor neurotoxicity.</description>
-      <itunes:summary>Status epilepticus, neuromuscular respiratory failure and the 20-30-40 rule, the dangerous headaches via SNOOP, spinal cord syndromes, encephalitis, and the HINTS exam.</itunes:summary>
-      <enclosure url="https://ibai1017.github.io/impodcasts/Neurological_Emergencies_2026_Podcast.mp3" length="28896813" type="audio/mpeg"/>
-      <guid isPermaLink="false">note-neurological-emergencies</guid>
-      <pubDate>Thu, 29 Oct 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>1806</itunes:duration>
-      <itunes:episode>16</itunes:episode>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-
-    <item>
-      <title>Rheumatology</title>
-      <description>The full rheumatology curriculum: the approach to arthritis and synovial fluid analysis, rheumatoid arthritis (classification, anti-CCP, extra-articular disease, and the DMARD ladder with methotrexate and biologic safety), the seronegative spondyloarthropathies, septic, gonococcal and Lyme arthritis, crystal disease (gout with urate-lowering therapy and allopurinol hypersensitivity, and CPPD), lupus and lupus nephritis, antiphospholipid syndrome, Sjogren's, systemic sclerosis with renal crisis, the inflammatory myopathies, the vasculitides (giant cell, PAN, the ANCA-associated group, cryoglobulinemia, and Behcet's), and the autoinflammatory syndromes including Still's and macrophage activation syndrome, closing with the rheumatologic emergencies.</description>
-      <itunes:summary>Arthritis approach, RA and the DMARDs, spondyloarthropathies, crystal disease, lupus and APS, scleroderma and myositis, the vasculitides, and the rheumatologic emergencies.</itunes:summary>
-      <enclosure url="https://ibai1017.github.io/impodcasts/Rheumatology_2026_Podcast.mp3" length="23811974" type="audio/mpeg"/>
-      <guid isPermaLink="false">note-rheumatology</guid>
-      <pubDate>Fri, 16 Oct 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>2381</itunes:duration>
-      <itunes:episode>15</itunes:episode>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-
-    <item>
-      <title>Perioperative Medicine</title>
-      <description>The complete pre-operative assessment: cardiac risk stratification with the RCRI and NT-proBNP (sticking to CCS), postoperative troponin screening and MINS, timing of surgery after recent PCI or stroke, valvular disease and aortic stenosis including low-flow low-gradient, frailty and delirium, perioperative medication management (beta blockers, ASA, statins, RAAS inhibitors, DMARDs and biologics), anticoagulation interruption and bridging with DOAC hold timing, VTE prophylaxis, anemia optimization and TXA, diabetes and stress steroids, respiratory risk and pulmonary hypertension, and surgery in special populations.</description>
-      <itunes:summary>Pre-op cardiac risk and MINS, medication management, anticoagulation and bridging, VTE prophylaxis, diabetes, steroids, and respiratory risk.</itunes:summary>
-      <enclosure url="https://ibai1017.github.io/impodcasts/Perioperative_Medicine_2026_Podcast.mp3" length="27223245" type="audio/mpeg"/>
-      <guid isPermaLink="false">note-perioperative-medicine</guid>
-      <pubDate>Sat, 27 Sep 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>2722</itunes:duration>
-      <itunes:episode>14</itunes:episode>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-
-    <item>
-      <title>Oncology &amp; Palliative Care</title>
-      <description>The oncologic emergencies (febrile neutropenia with MASCC, hypercalcemia, tumor lysis, SVC syndrome, malignant bowel obstruction, cord compression, brain metastases, and immune checkpoint toxicity), cancer screening and prevention, solid-tumour and paraneoplastic pearls, and palliative care including performance status, opioid rotation, symptom management, and MAID.</description>
-      <itunes:summary>Oncologic emergencies, cancer screening, paraneoplastic syndromes, and palliative care with opioid rotation and MAID.</itunes:summary>
-      <enclosure url="https://ibai1017.github.io/impodcasts/Oncology_Palliative_2026_Podcast.mp3" length="11147181" type="audio/mpeg"/>
-      <guid isPermaLink="false">note-oncology-palliative</guid>
-      <pubDate>Wed, 24 Sep 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>696</itunes:duration>
-      <itunes:episode>13</itunes:episode>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-
-    <item>
-      <title>Obstetric Medicine</title>
-      <description>Internal medicine problems in pregnancy: hypertension and pre-eclampsia with magnesium and aspirin prevention, venous thromboembolism and the pregnancy-adapted workup, thrombocytopenia and anemia, diabetes preconception and gestational, the liver disorders including cholestasis and acute fatty liver, cardiac disease including peripartum cardiomyopathy and arrhythmias, respiratory issues, and pre-pregnancy counselling.</description>
-      <itunes:summary>Hypertension and pre-eclampsia, VTE, thrombocytopenia, diabetes, liver disorders, cardiac and respiratory, and counselling.</itunes:summary>
-      <enclosure url="https://ibai1017.github.io/impodcasts/Obstetric_Medicine_2026_Podcast.mp3" length="11686317" type="audio/mpeg"/>
-      <guid isPermaLink="false">note-obstetric-medicine</guid>
-      <pubDate>Tue, 23 Sep 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>730</itunes:duration>
-      <itunes:episode>12</itunes:episode>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-
-    <item>
-      <title>Neurology</title>
-      <description>Stroke in depth (hyperacute ischemic and hemorrhagic management, secondary workup and prevention by mechanism, cerebral venous thrombosis, and the stroke syndromes), multiple sclerosis, movement disorders including tremor and the parkinsonisms, peripheral neuropathy, and ALS. Seizures, headache, and neuromuscular emergencies are in the separate Neuro Emergencies episode.</description>
-      <itunes:summary>Stroke, multiple sclerosis, movement disorders, peripheral neuropathy, and ALS.</itunes:summary>
-      <enclosure url="https://ibai1017.github.io/impodcasts/Neurology_2026_Podcast.mp3" length="12773421" type="audio/mpeg"/>
-      <guid isPermaLink="false">note-neurology</guid>
-      <pubDate>Mon, 22 Sep 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>798</itunes:duration>
-      <itunes:episode>11</itunes:episode>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-
-    <item>
-      <title>Nephrology</title>
-      <description>Acid-base disorders with the full stepwise approach, sodium and the ADH classification of hyponatremia, potassium and C-BIG-K, hypertension including secondary causes and emergencies, glomerular disease nephritic and nephrotic, acute kidney injury, and chronic kidney disease progression and its complications.</description>
-      <itunes:summary>Acid-base, sodium, potassium, hypertension, glomerular disease, AKI, and CKD.</itunes:summary>
-      <enclosure url="https://ibai1017.github.io/impodcasts/Nephrology_2026_Podcast.mp3" length="16008237" type="audio/mpeg"/>
-      <guid isPermaLink="false">note-nephrology</guid>
-      <pubDate>Sun, 21 Sep 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>1000</itunes:duration>
-      <itunes:episode>10</itunes:episode>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-
-    <item>
-      <title>Infectious Diseases</title>
-      <description>A tour of the organ systems: CNS infections and meningitis, infective endocarditis, pneumonia and influenza and COVID, infectious diarrhea and C. difficile, intra-abdominal infections, UTIs, sexually transmitted infections, skin and soft tissue including necrotizing fasciitis, bone and joint infections, HIV, tuberculosis, and the febrile returning traveler and malaria.</description>
-      <itunes:summary>Meningitis, endocarditis, pneumonia, diarrhea, UTI, STIs, skin/soft tissue, bone/joint, HIV, TB, and travel.</itunes:summary>
-      <enclosure url="https://ibai1017.github.io/impodcasts/Infectious_Diseases_2026_Podcast.mp3" length="16433709" type="audio/mpeg"/>
-      <guid isPermaLink="false">note-infectious-diseases</guid>
-      <pubDate>Sat, 20 Sep 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>1027</itunes:duration>
-      <itunes:episode>9</itunes:episode>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-
-    <item>
       <title>Hematology</title>
-      <description>Malignant hematology (acute leukemia and APL, the myeloproliferative neoplasms, MDS, aplastic anemia and PNH, lymphomas and CLL, and plasma cell disorders) and classical hematology (thrombosis and anticoagulation, bleeding disorders, ITP, the hemolytic anemias, TTP and HIT, transfusion medicine, and sickle cell disease).</description>
-      <itunes:summary>Leukemias, MPNs, lymphoma, myeloma, thrombosis, bleeding, TTP, HIT, transfusion, and sickle cell.</itunes:summary>
-      <enclosure url="https://ibai1017.github.io/impodcasts/Hematology_2026_Podcast.mp3" length="19524141" type="audio/mpeg"/>
+      <description>Hematology: acute leukemia and APL emergencies (tumour lysis, leukostasis, DIC), CML, polycythemia vera, essential thrombocythemia (revised IPSET), myelofibrosis, CMML, MDS, aplastic anemia, PNH, lymphoma workup and staging, CLL treatment indications, MGUS to myeloma (SLiM CRAB), amyloidosis, Waldenstrom; VTE duration, DOAC dosing and cautions, COBRRA and API-CAT, AHA/ACC 2026 PE categories, thrombolysis, filters, superficial and unusual site clots, thrombophilia testing; von Willebrand disease, acquired and congenital hemophilia, ITP (ASH 2026), reversal; warm and cold AIHA, TTP, HIT; iron (ASH 2026 ferritin cut-offs), transfusion thresholds and reactions, massive transfusion, the 2026 Jehovah's Witness policy; sickle cell disease and hyperhemolysis; bonus topics and 23 practice questions.</description>
+      <itunes:summary>Malignant and classical hematology, thrombosis, bleeding, hemolysis, transfusion and sickle cell disease, with practice questions.</itunes:summary>
+      <enclosure url="https://ibai1017.github.io/impodcasts/Hematology_2027_Podcast.mp3" length="23770432" type="audio/mpeg"/>
       <guid isPermaLink="false">note-hematology</guid>
-      <pubDate>Fri, 19 Sep 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>1220</itunes:duration>
+      <pubDate>Fri, 27 Nov 2026 03:00:00 +0000</pubDate>
+      <itunes:duration>2374</itunes:duration>
       <itunes:episode>8</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
     </item>
 
     <item>
       <title>Geriatric Medicine</title>
-      <description>The spectrum of cognitive impairment and all the dementias, delirium, depression in older adults, falls, disease management including blood pressure and diabetes targets by function, polypharmacy and deprescribing, and vaccinations.</description>
-      <itunes:summary>Dementia, delirium, depression, falls, disease management, polypharmacy, and vaccinations.</itunes:summary>
-      <enclosure url="https://ibai1017.github.io/impodcasts/Geriatrics_2026_Podcast.mp3" length="15121581" type="audio/mpeg"/>
+      <description>Geriatric medicine: normal cognitive aging, dementia risk factors (Lancet 2024, WHO 2026, caffeine), mild behavioural impairment, subjective decline, MCI and dementia, cognitive tests, workup and imaging, Alzheimer, vascular, Lewy body and frontotemporal dementia, rapidly progressive dementia and NPH; cholinesterase inhibitors, memantine and amyloid monoclonals, driving and BPSD (2024 Canadian guideline); delirium screening, prevention and management; depression; falls (World Falls Guidelines); hypertension, diabetes, obesity drugs and statins in older adults; polypharmacy, Beers and deprescribing; vaccines; bonus topics and 25 practice questions.</description>
+      <itunes:summary>Dementia and MCI, delirium, depression, falls, disease management, polypharmacy and vaccines in older adults, with practice questions.</itunes:summary>
+      <enclosure url="https://ibai1017.github.io/impodcasts/Geriatrics_2027_Podcast.mp3" length="19866548" type="audio/mpeg"/>
       <guid isPermaLink="false">note-geriatrics</guid>
-      <pubDate>Thu, 18 Sep 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>945</itunes:duration>
+      <pubDate>Fri, 27 Nov 2026 01:30:00 +0000</pubDate>
+      <itunes:duration>1984</itunes:duration>
       <itunes:episode>7</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
     </item>
 
     <item>
-      <title>Critical Care &amp; Toxicology</title>
-      <description>Shock and sepsis with fluid responsiveness and vasopressors, respiratory failure and ARDS, weaning, sedation and delirium, temperature management, neuroprognostication and determination of death, and a full toxicology run: the general approach, tricyclics, toxic alcohols, salicylates, acetaminophen, the gas toxins, lithium, digoxin, organophosphates, and the hyperthermic toxidromes.</description>
-      <itunes:summary>Shock and sepsis, respiratory failure and ARDS, sedation and delirium, determination of death, and toxicology.</itunes:summary>
-      <enclosure url="https://ibai1017.github.io/impodcasts/Critical_Care_2026_Podcast.mp3" length="19574829" type="audio/mpeg"/>
+      <title>Critical Care and Toxicology</title>
+      <description>Critical care and toxicology: shock types, the 2026 Surviving Sepsis update (fluids, MAP targets, antibiotics, prolonged beta-lactam infusion, steroids), vasopressors and cardiogenic shock; HFNC and NIV, ventilator basics, ARDS (Berlin criteria, lung-protective ventilation, proning, dexamethasone, ECMO), weaning; sedation, delirium, pain and sleep; neuroprognostication after cardiac arrest, death by circulatory and neurologic criteria, neuro-ICU and ICU weakness; toxicology approach, antidotes, digoxin, tricyclics, toxic alcohols, salicylates, acetaminophen, carbon monoxide, cyanide, methemoglobinemia, lithium, organophosphates, opioids and medetomidine, hyperthermic syndromes; and 30 practice questions.</description>
+      <itunes:summary>Shock and sepsis, ventilation and ARDS, delirium, cardiac arrest and death determination, and toxicology, with practice questions.</itunes:summary>
+      <enclosure url="https://ibai1017.github.io/impodcasts/Critical_Care_2027_Podcast.mp3" length="19770472" type="audio/mpeg"/>
       <guid isPermaLink="false">note-critical-care</guid>
-      <pubDate>Wed, 17 Sep 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>1223</itunes:duration>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>1975</itunes:duration>
       <itunes:episode>6</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
     </item>
 
     <item>
       <title>Gastroenterology</title>
-      <description>Liver enzyme patterns, hepatitis B and C, alcohol hepatitis, fatty liver disease, cirrhosis and its complications, hemochromatosis, celiac disease, inflammatory bowel disease, G-I bleeding, H. pylori, GERD and Barrett's, dysphagia and achalasia, eosinophilic esophagitis, and pancreatitis.</description>
-      <itunes:summary>Liver, intestines, esophagus, and pancreas.</itunes:summary>
-      <enclosure url="https://ibai1017.github.io/impodcasts/Gastroenterology_2026_Podcast.mp3" length="18615213" type="audio/mpeg"/>
+      <description>Gastroenterology: liver enzyme patterns, hepatitis A, B (CASL 2025 treatment, screening and HCC surveillance) and C, alcohol-associated hepatitis, MASLD (CASL 2026 screening), cirrhosis care, portal hypertension and carvedilol, hepatic encephalopathy (ACG 2026), ascites and SBP, PBC, hemochromatosis and transplant; celiac disease; Crohn's and ulcerative colitis including acute severe UC rescue; upper GI bleeding and antithrombotics; diverticulitis (ACG 2026); H. pylori; GERD, Barrett's, achalasia and EoE; acute, chronic and autoimmune pancreatitis; bonus topics and 21 practice questions.</description>
+      <itunes:summary>Liver, viral hepatitis, cirrhosis, celiac, IBD, GI bleeding, H. pylori, esophagus and pancreas, with practice questions.</itunes:summary>
+      <enclosure url="https://ibai1017.github.io/impodcasts/Gastroenterology_2027_Podcast.mp3" length="21247924" type="audio/mpeg"/>
       <guid isPermaLink="false">note-gastroenterology</guid>
-      <pubDate>Tue, 16 Sep 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>1163</itunes:duration>
+      <pubDate>Thu, 26 Nov 2026 22:30:00 +0000</pubDate>
+      <itunes:duration>2122</itunes:duration>
       <itunes:episode>5</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
     </item>
 
     <item>
       <title>Respirology</title>
-      <description>Asthma diagnosis and the inhaled steroid backbone, COPD by symptoms and exacerbations with triple therapy, smoking cessation, Light's criteria and pleural pH, idiopathic pulmonary fibrosis and antifibrotics, sarcoidosis, pneumothorax, home oxygen, and the hypoxemia and hemoptysis approaches.</description>
-      <itunes:summary>Airways disease, pleural and interstitial disease, and core approaches.</itunes:summary>
-      <enclosure url="https://ibai1017.github.io/impodcasts/Respirology_2026_Podcast.mp3" length="19700397" type="audio/mpeg"/>
+      <description>Respirology: asthma diagnosis, control criteria, ICS dosing, GINA versus CTS treatment, severe asthma and biologics, exacerbations; COPD diagnosis, inhaler algorithm, add-ons, vaccines and exacerbation management; smoking cessation; pleural effusion workup and parapneumonic and malignant effusions; bronchiectasis; interstitial lung disease and IPF; sarcoidosis; pneumothorax; pulmonary hypertension; hypoxemia and blood gases; sleep apnea and driving; hemoptysis; chronic cough, pulmonary nodules and PFT interpretation; and 19 practice questions.</description>
+      <itunes:summary>Asthma, COPD, pleural disease, bronchiectasis, ILD, sarcoid, pneumothorax, pulmonary hypertension, sleep and PFTs, with practice questions.</itunes:summary>
+      <enclosure url="https://ibai1017.github.io/impodcasts/Respirology_2027_Podcast.mp3" length="21336082" type="audio/mpeg"/>
       <guid isPermaLink="false">note-respirology</guid>
-      <pubDate>Mon, 15 Sep 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>1231</itunes:duration>
+      <pubDate>Thu, 26 Nov 2026 21:00:00 +0000</pubDate>
+      <itunes:duration>2131</itunes:duration>
       <itunes:episode>4</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
     </item>
 
     <item>
       <title>Cardiology</title>
-      <description>Stable coronary disease and acute coronary syndromes, antiplatelet durations, heart failure with reduced and non-reduced ejection fraction, devices, hypertrophic cardiomyopathy and amyloid, valve intervention thresholds, aortic dissection and aneurysms, pericardial disease, arrhythmias and anticoagulation, and peripheral arterial disease.</description>
-      <itunes:summary>Coronary disease, heart failure, valves, aorta, pericardium, arrhythmias, and PAD.</itunes:summary>
-      <enclosure url="https://ibai1017.github.io/impodcasts/Cardiology_2026_Podcast.mp3" length="28449837" type="audio/mpeg"/>
+      <description>Cardiology: stable coronary disease testing and treatment, acute coronary syndromes (antiplatelet loading, STEMI reperfusion and lysis contraindications, NSTE-ACS timing, DAPT duration and bleeding-risk step-down), MINOCA, heart failure (quadruple therapy, add-ons, HFnrEF, diuretics), ICD and CRT criteria from the 2026 device guideline, hypertrophic cardiomyopathy and amyloidosis, valve disease and anticoagulation after replacement, aortic dissection and aneurysm, pericarditis and constriction, atrial fibrillation (stroke prevention, DOAC dosing, AF with CAD, cardioversion, rhythm control), pacing, ventricular arrhythmias and ACLS doses, syncope, peripheral arterial disease, driving rules, and 46 practice questions.</description>
+      <itunes:summary>Coronary disease and ACS, heart failure and devices, valves, aorta, pericardium, arrhythmias, syncope and PAD, with practice questions.</itunes:summary>
+      <enclosure url="https://ibai1017.github.io/impodcasts/Cardiology_2027_Podcast.mp3" length="24865206" type="audio/mpeg"/>
       <guid isPermaLink="false">note-cardiology</guid>
-      <pubDate>Sun, 14 Sep 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>1778</itunes:duration>
+      <pubDate>Thu, 26 Nov 2026 19:30:00 +0000</pubDate>
+      <itunes:duration>2484</itunes:duration>
       <itunes:episode>3</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
     </item>
 
     <item>
-      <title>Allergy &amp; Immunology</title>
-      <description>Anaphylaxis and epinephrine, urticaria and the antihistamine ladder, histamine versus bradykinin angioedema and hereditary angioedema, penicillin allergy and delabeling, pseudoallergic reactions, the drug-rash spectrum from morbilliform to DRESS and Stevens Johnson, common variable immunodeficiency, and bonus mastocytosis and eosinophilia.</description>
-      <itunes:summary>Anaphylaxis, urticaria, angioedema, drug allergy and rashes, immunodeficiency, and bonus topics.</itunes:summary>
-      <enclosure url="https://ibai1017.github.io/impodcasts/Allergy_2026_Podcast.mp3" length="10869549" type="audio/mpeg"/>
+      <title>Allergy and Immunology</title>
+      <description>Allergy and clinical immunology: anaphylaxis diagnosis and epinephrine dosing (glucagon with beta blockers), urticaria and the chronic spontaneous urticaria treatment ladder, histamine versus bradykinin angioedema (ACE inhibitor, acquired and hereditary), penicillin allergy delabelling and beta-lactam cross-reactivity, pseudoallergic reactions, drug rashes (morbilliform, DRESS, SJS/TEN), common variable immunodeficiency and IVIG, plus primary immunodeficiency warning signs, mastocytosis, eosinophilia, common myths and 7 practice questions.</description>
+      <itunes:summary>Anaphylaxis, urticaria and angioedema, drug allergy, immunodeficiency, mastocytosis and eosinophilia, with practice questions.</itunes:summary>
+      <enclosure url="https://ibai1017.github.io/impodcasts/Allergy_and_Immunology_2027_Podcast.mp3" length="17275568" type="audio/mpeg"/>
       <guid isPermaLink="false">note-allergy-immunology</guid>
-      <pubDate>Sat, 13 Sep 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>679</itunes:duration>
+      <pubDate>Thu, 26 Nov 2026 17:00:00 +0000</pubDate>
+      <itunes:duration>1078</itunes:duration>
       <itunes:episode>2</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
     </item>
 
     <item>
       <title>Endocrinology</title>
-      <description>Hypercalcemia and the parathyroid workup, MEN syndromes, hyper- and hypothyroidism through thyroid storm and myxedema coma, the 2023 osteoporosis guideline, diabetes end to end, adrenal and pituitary, lipids, and bonus topics.</description>
-      <itunes:summary>Hypercalcemia, thyroid, bone, diabetes, adrenal and pituitary, lipids, and bonus topics.</itunes:summary>
-      <enclosure url="https://ibai1017.github.io/impodcasts/Endocrinology_2026_Podcast.mp3" length="23096877" type="audio/mpeg"/>
+      <description>A full walkthrough of endocrinology: diabetes diagnosis and targets, type 1 management with automated insulin delivery and CGM, DKA and HHS, the type 2 algorithm with SGLT2 inhibitor, GLP-1 and tirzepatide outcome data and kidney dosing, vascular and microvascular protection, MASLD, and hypoglycemia; hypercalcemia, FHH, hyperparathyroidism and hypoparathyroidism; MEN syndromes; hyperthyroidism, antithyroid drugs, orbitopathy, pregnancy and thyroid storm; subclinical and pregnancy hypothyroidism and myxedema coma; osteoporosis screening, FRAX, drug choice and atypical fractures, and Paget's; adrenal insufficiency, Cushing's, primary aldosteronism, pheochromocytoma, incidentalomas and pituitary disease; lipid screening and targets; plus reproductive endocrinology, transgender care, thyroid nodules, obesity and 21 practice questions.</description>
+      <itunes:summary>Diabetes, calcium and parathyroid, thyroid, osteoporosis, adrenal and pituitary, lipids, and bonus topics, with practice questions.</itunes:summary>
+      <enclosure url="https://ibai1017.github.io/impodcasts/Endocrinology_2027_Podcast.mp3" length="25672418" type="audio/mpeg"/>
       <guid isPermaLink="false">note-endocrinology</guid>
-      <pubDate>Fri, 12 Sep 2026 12:00:00 +0000</pubDate>
-      <itunes:duration>1443</itunes:duration>
+      <pubDate>Thu, 26 Nov 2026 15:45:00 +0000</pubDate>
+      <itunes:duration>2564</itunes:duration>
       <itunes:episode>1</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
     </item>
-
   </channel>
 </rss>
