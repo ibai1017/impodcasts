@@ -26,6 +26,114 @@
     <atom:link href="https://ibai1017.github.io/impodcasts/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>Medical Ethics</title>
+      <description>Medical ethics and applied scenarios: the in-person applied exam format, a general approach to stations, patient-centred communication (FIFE), consent and capacity, the substitute decision maker hierarchy, waiver of consent, the 2026 Jehovah's Witness blood policy change, fitness to drive (CMA and CCS 2023), the troubled colleague, MAID (history, eligibility, two tracks, final consent waiver, Quebec advance requests, mental illness exclusion now indefinite, conscientious objection), withdrawal versus withholding CPR, disclosure of error, confidentiality, QI, and Truth and Reconciliation.</description>
+      <itunes:summary>Consent, capacity, driving, end of life and MAID, disclosure, confidentiality and Truth and Reconciliation for the applied exam.</itunes:summary>
+      <enclosure url="https://ibai1017.github.io/impodcasts/Medical_Ethics_2027_Podcast.mp3" length="23636338" type="audio/mpeg"/>
+      <guid isPermaLink="false">note-medical-ethics</guid>
+      <pubDate>Fri, 27 Nov 2026 16:30:00 +0000</pubDate>
+      <itunes:duration>1476</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Neurological Emergencies</title>
+      <description>Neurological emergencies: encephalopathy workup, HSV encephalitis (DexEnceph), autoimmune encephalitis, West Nile; status epilepticus and refractory status, functional seizures (AAN 2026), first seizure workup, epilepsy definitions and ILAE 2025 terms, choosing antiseizure drugs, counselling and driving; neuromuscular respiratory failure, myasthenic crisis and maintenance, Guillain-Barre, ICI-3M syndrome; headache red flags, raised ICP, aneurysmal SAH, migraine acute and preventive therapy (CGRP); bonus slides on cord syndromes, vertigo and HINTS, TBI, neurotoxins and pregnancy; 16 bonus questions.</description>
+      <itunes:summary>Encephalitis, seizures and status, myasthenia, Guillain-Barre and headache emergencies, with practice questions.</itunes:summary>
+      <enclosure url="https://ibai1017.github.io/impodcasts/Neurological_Emergencies_2027_Podcast.mp3" length="24349390" type="audio/mpeg"/>
+      <guid isPermaLink="false">note-neurological-emergencies</guid>
+      <pubDate>Fri, 27 Nov 2026 15:00:00 +0000</pubDate>
+      <itunes:duration>1520</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Rheumatology</title>
+      <description>Rheumatology: inflammatory joint pain, synovial fluid, arthritis differentials; rheumatoid arthritis (classification, extra-articular disease, CRA 2026 living guideline, DMARD toxicity and monitoring, biologic and JAK inhibitor screening, vaccines, mimics); spondyloarthritis; pregnancy; septic, gonococcal, Lyme and reactive arthritis; gout (HLA-B*58:01) and CPPD; SLE (criteria, labs, drug-induced lupus, management, lupus nephritis triple therapy, obinutuzumab), APS (2023 criteria), Sjogren's, systemic sclerosis and renal crisis, Raynaud's, myositis, ILD screening; vasculitis (GCA and PMR EULAR 2025, Takayasu, PAN, ANCA vasculitis, cryoglobulinemia, cutaneous LCV, Behcet's); Still's disease, MAS, relapsing polychondritis, VEXAS; OA, fibromyalgia; bonus questions.</description>
+      <itunes:summary>Inflammatory and crystal arthritis, lupus and connective tissue disease, vasculitis and autoinflammatory disease, with practice questions.</itunes:summary>
+      <enclosure url="https://ibai1017.github.io/impodcasts/Rheumatology_2027_Podcast.mp3" length="31082621" type="audio/mpeg"/>
+      <guid isPermaLink="false">note-rheumatology</guid>
+      <pubDate>Fri, 27 Nov 2026 13:30:00 +0000</pubDate>
+      <itunes:duration>1941</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Perioperative Medicine</title>
+      <description>Perioperative medicine: CCS approach by surgical urgency, RCRI, NT-proBNP (VISION) and postoperative troponin screening, no routine stress testing or revascularization, MINS, aortic stenosis and low-flow low-gradient AS, timing after PCI and stroke, POAF, devices; frailty, prehabilitation (PREPARE), delirium; medications (beta blockers, ASA, P2Y12 inhibitors, statins, ACEi/ARB, SGLT2i, GLP-1 RA per CAS 2026, insulin, DMARDs); anticoagulant interruption, bridging, ASRA 2025 neuraxial timing, VTE prophylaxis; anemia, IV iron, the 2026 Jehovah's Witness change, TXA and TRACTION; diabetes, stress steroids, pulmonary risk, pulmonary hypertension; OSA, pregnancy, cirrhosis, dialysis; bonus questions.</description>
+      <itunes:summary>Cardiac risk, frailty, medication and anticoagulation management, anemia, diabetes, steroids and lungs around surgery, with practice questions.</itunes:summary>
+      <enclosure url="https://ibai1017.github.io/impodcasts/Perioperative_Medicine_2027_Podcast.mp3" length="24174492" type="audio/mpeg"/>
+      <guid isPermaLink="false">note-perioperative-medicine</guid>
+      <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>1509</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Oncology and Palliative Care</title>
+      <description>Oncology and palliative care: febrile neutropenia and MASCC, G-CSF (ASCO 2026), hypercalcemia, tumour lysis, malignant bowel obstruction, SVC syndrome, cord compression, brain and leptomeningeal metastases; screening (CTFPHC ended 2026; breast, lung, colorectal, HCC, cervical; do not screen PESTO) and prevention (alcohol, smoking 2025); breast, lung, colorectal, prostate, testicular, melanoma, renal, ovarian, thyroid and head and neck cancers; chemotherapy, targeted, immunotherapy and radiation toxicities; early palliative care, performance status, opioid titration and rotation (2026), symptom management, MAID; survivorship; bonus questions.</description>
+      <itunes:summary>Oncologic emergencies, screening, solid tumours, treatment toxicities, palliative care and MAID, with practice questions.</itunes:summary>
+      <enclosure url="https://ibai1017.github.io/impodcasts/Oncology_and_Palliative_Care_2027_Podcast.mp3" length="27030092" type="audio/mpeg"/>
+      <guid isPermaLink="false">note-oncology</guid>
+      <pubDate>Fri, 27 Nov 2026 10:30:00 +0000</pubDate>
+      <itunes:duration>1688</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Obstetric Medicine</title>
+      <description>Obstetric medicine: physiology, hypertensive disorders (CHAP, CHIPS, targets, drugs and doses, drugs to avoid), pre-eclampsia (risk factors incl. IBD, diagnosis, ASA 81 vs 162, severe features, magnesium sulfate, delivery timing, postpartum and long-term CV risk), obstetric APS; diabetes (preconception, T1/T2, GDM screening, targets, postpartum); VTE (YEARS/ARTEMIS, radiation, LMWH, prophylaxis, peripartum timing, contraception), thrombocytopenia and ITP, anemia (oral iron for all, 2026); liver disease of pregnancy, nausea, IBD, hepatitis B and C; peripartum cardiomyopathy, arrhythmias, valves; pneumonia, OSA (ACCP 2026); bonus slides and 15 practice questions.</description>
+      <itunes:summary>Hypertension and pre-eclampsia, diabetes, VTE, platelets, liver, heart and lung disease in pregnancy, with practice questions.</itunes:summary>
+      <enclosure url="https://ibai1017.github.io/impodcasts/Obstetric_Medicine_2027_Podcast.mp3" length="28718671" type="audio/mpeg"/>
+      <guid isPermaLink="false">note-obstetric-medicine</guid>
+      <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
+      <itunes:duration>1793</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Neurology</title>
+      <description>Neurology: hyperacute ischemic stroke (code stroke imaging, thrombolysis criteria and exclusions, tenecteplase vs alteplase, EVT 2026 including basilar and large core, BP targets, post-lytic hemorrhage and angioedema, glucose, antiplatelets, seizures), ICH (reversal, BP, restarting anticoagulation), TIA/stroke workup, AF timing, PFO, ESUS, carotid stenosis, dissection, secondary prevention, stroke in the young and pregnancy, cerebral venous thrombosis, stroke syndromes; MS (2024 McDonald criteria, attacks, DMT toxicities); tremor, Parkinson disease and Parkinson-plus; peripheral neuropathy; ALS; bonus slides and 19 practice questions.</description>
+      <itunes:summary>Stroke, MS, movement disorders, peripheral neuropathy and ALS, with practice questions.</itunes:summary>
+      <enclosure url="https://ibai1017.github.io/impodcasts/Neurology_2027_Podcast.mp3" length="30000574" type="audio/mpeg"/>
+      <guid isPermaLink="false">note-neurology</guid>
+      <pubDate>Fri, 27 Nov 2026 07:30:00 +0000</pubDate>
+      <itunes:duration>1873</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Nephrology</title>
+      <description>Nephrology: acid-base (compensation, anion gap, delta-delta, osmolar gap, urine anion gap, RTAs, metabolic alkalosis, Bartter, Gitelman, Liddle); hyponatremia (3% saline dosing, causes by ADH, overcorrection), hypernatremia and DI; hyper- and hypokalemia; Hypertension Canada 2025 (diagnosis at 130/80, treat at 140/90 or high risk, irbesartan/HCTZ algorithm, SPRINT candidates, special targets, secondary hypertension, emergencies); glomerular disease (anti-GBM, ANCA, lupus nephritis, IgA nephropathy KDIGO 2025, nephrotic syndrome); AKI (AIN, contrast-associated AKI, rhabdomyolysis, hepatorenal); CKD (KFRE, SGLT2i, finerenone, GLP-1 RA, anemia KDIGO 2026, MBD, potassium, dialysis indications); bonus nuggets and practice cases.</description>
+      <itunes:summary>Acid-base, sodium, potassium, hypertension, glomerular disease, AKI and CKD, with practice cases.</itunes:summary>
+      <enclosure url="https://ibai1017.github.io/impodcasts/Nephrology_2027_Podcast.mp3" length="20978122" type="audio/mpeg"/>
+      <guid isPermaLink="false">note-nephrology</guid>
+      <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>2096</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Infectious Diseases</title>
+      <description>Infectious diseases: microbiology and AmpC (HECK), meningitis (CSF, empiric therapy, dexamethasone, meningococcal prophylaxis), endocarditis (Duke-ISCVID 2023, AHA 2026 imaging, regimens without gentamicin, 4 vs 6 weeks, surgery, prophylaxis), CAP, HAP/VAP, influenza, H5N1, COVID; diarrhea, C. difficile, intra-abdominal infection; UTI (IDSA 2025 complicated UTI), prostatitis, gonorrhea, chlamydia, syphilis, mpox; cellulitis, necrotizing fasciitis, toxic shock; osteomyelitis, diabetic foot, vertebral osteomyelitis, PJI; HIV care, ART, OI prophylaxis and treatment, pregnancy, PrEP and PEP; TB infection and disease; travel fever, malaria, strongyloides, arboviruses, plague, Ebola; fungal infections; bonus topics and 36 practice questions.</description>
+      <itunes:summary>CNS, cardiac, respiratory, GI, GU, skin, bone, HIV, TB, travel and fungal infections, with practice questions.</itunes:summary>
+      <enclosure url="https://ibai1017.github.io/impodcasts/Infectious_Diseases_2027_Podcast.mp3" length="24508707" type="audio/mpeg"/>
+      <guid isPermaLink="false">note-infectious-diseases</guid>
+      <pubDate>Fri, 27 Nov 2026 04:30:00 +0000</pubDate>
+      <itunes:duration>2448</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Hematology</title>
       <description>Hematology: acute leukemia and APL emergencies (tumour lysis, leukostasis, DIC), CML, polycythemia vera, essential thrombocythemia (revised IPSET), myelofibrosis, CMML, MDS, aplastic anemia, PNH, lymphoma workup and staging, CLL treatment indications, MGUS to myeloma (SLiM CRAB), amyloidosis, Waldenstrom; VTE duration, DOAC dosing and cautions, COBRRA and API-CAT, AHA/ACC 2026 PE categories, thrombolysis, filters, superficial and unusual site clots, thrombophilia testing; von Willebrand disease, acquired and congenital hemophilia, ITP (ASH 2026), reversal; warm and cold AIHA, TTP, HIT; iron (ASH 2026 ferritin cut-offs), transfusion thresholds and reactions, massive transfusion, the 2026 Jehovah's Witness policy; sickle cell disease and hyperhemolysis; bonus topics and 23 practice questions.</description>
       <itunes:summary>Malignant and classical hematology, thrombosis, bleeding, hemolysis, transfusion and sickle cell disease, with practice questions.</itunes:summary>
